@@ -10,9 +10,9 @@
 
 ## 👋 Sobre mim
 
-Sou estudante de **Gestão e Tecnologia da Informação** e técnico em **Mecânica**. Gosto de entender como as coisas funcionam por dentro e de transformar tarefas chatas e repetitivas em ferramentas simples de usar.
+Sou estudante de **Gestão e Tecnologia da Informação**. Gosto de entender como as coisas funcionam por dentro e de transformar tarefas chatas e repetitivas em ferramentas simples de usar.
 
-Hoje meu foco é **automação e otimização do Windows** com **PowerShell** e **C#**. Desenvolvo com a ajuda de IA (Claude e Claude Code): eu defino o que o programa precisa fazer, testo tudo no meu próprio PC e aprovo cada mudança.
+Hoje meu foco é **automação e otimização do Windows** com **PowerShell** e **C#**.
 
 Nas horas vagas faço live na Twitch como **[Kurai](https://www.twitch.tv/kurai_kkk)** 🎮
 
