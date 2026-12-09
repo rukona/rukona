@@ -14,7 +14,7 @@ Sou estudante de **Gestão e Tecnologia da Informação** e técnico em **Mecân
 
 Hoje meu foco é **automação e otimização do Windows** com **PowerShell** e **C#**. Desenvolvo com a ajuda de IA (Claude e Claude Code): eu defino o que o programa precisa fazer, testo tudo no meu próprio PC e aprovo cada mudança.
 
-Nas horas vagas faço live na Twitch como **Kurai** 🎮
+Nas horas vagas faço live na Twitch como **[Kurai](https://www.twitch.tv/kurai_kkk)** 🎮
 
 ## ⚡ Projeto em destaque: Otimizador Kurai
 
@@ -52,4 +52,4 @@ App para Windows 10 e 11 que otimiza, verifica e monitora o PC, com foco em jogo
 
 ---
 
-<p align="center"><sub>🇺🇸 IT Management student from São Paulo, Brazil, focused on Windows automation with PowerShell and C#. Open to opportunities.</sub></p>
+<p align="center"><sub>🌎 IT Management student from São Paulo, Brazil, focused on Windows automation with PowerShell and C#. Open to opportunities.</sub></p>
